@@ -1,6 +1,6 @@
 # trust-core
 
-**[Try it in your browser →](https://lkopietz3-byte.github.io/honesty-kits/#trust-core)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
+**[Try it in your browser →](https://honestykits.com/#trust-core)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
 
 Two lenses on entity trust, and they are not equally strong.
 
